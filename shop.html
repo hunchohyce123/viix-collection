@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - VIIX WEARS</title>
+    <meta name="description" content="Shop our exclusive collection of stylish apparel at VIIX WEARS. Find the perfect outfit today.">
+    <meta name="theme-color" content="#041e42">
+    <link rel="icon" href="images/logo.JPG" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <a href="index.html" class="brand" aria-label="VIIX WEARS home">
+            <img src="images/logo.JPG" alt="viix logo" class="logo-img">
+        </a>
+
+        <nav aria-label="Primary navigation">
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" aria-current="page" href="shop.html">SHOP</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-cta">
+            <a href="tel:+2349126061218" class="phone-link" aria-label="Call viix-theme">0912-606-1218</a>
+            <a href="contact.html" class="btn small">Book Now</a>
+        </div>
+
+        <div class="toggle-wrapper">
+            <button id="btn" class="toggle-btn" aria-pressed="false" title="Toggle dark mode">
+                <i id="btnicon" class="fa-solid fa-moon" aria-hidden="true"></i>
+                <span id="btntext">Dark Mode</span>
+            </button>
+        </div>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <!-- Shop Banner -->
+    <section class="shop-banner">
+        <div class="banner-content">
+            <h1>Our Collection</h1>
+            <p>Discover our premium selection of stylish apparel</p>
+        </div>
+    </section>
+
+    <!-- Shop Filters & Products -->
+    <section class="shop-section section-p1">
+        <div class="shop-container">
+            <!-- Sidebar Filters -->
+            <aside class="shop-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox" class="category-filter" value="polos"> Polos</label>
+                    <label><input type="checkbox" class="category-filter" value="hoodies"> Hoodies</label>
+                    <label><input type="checkbox" class="category-filter" value="caps"> Caps</label>
+                    <label><input type="checkbox" class="category-filter" value="skirts"> Skirts</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" min="0" max="150" value="150" class="price-range" id="priceRange">
+                    <p>Up to $<span id="priceValue">150</span></p>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Size</h4>
+                    <label><input type="checkbox" class="size-filter" value="xs"> XS</label>
+                    <label><input type="checkbox" class="size-filter" value="s"> S</label>
+                    <label><input type="checkbox" class="size-filter" value="m"> M</label>
+                    <label><input type="checkbox" class="size-filter" value="l"> L</label>
+                    <label><input type="checkbox" class="size-filter" value="xl"> XL</label>
+                </div>
+
+                <button class="filter-reset" onclick="resetFilters()">Reset Filters</button>
+            </aside>
+
+            <!-- Products Grid -->
+            <div class="shop-products">
+                <div class="shop-header">
+                    <h2>All Products</h2>
+                    <div class="sort-options">
+                        <select id="sortBy">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="pro-container" id="shopContainer">
+                    <!-- Products will be loaded here -->
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5978.JPG" alt="Black Polo">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>BLACK VIIX SHORTSLEEVE POLO</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5977.JPG" alt="White Polo">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>WHITE VIIX SHORTSLEEVE POLO</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5969.JPG" alt="Panel Cap">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX PANEL CAP WHITE</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5975.JPG" alt="Hoodie">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX FLEECE HOODIE PANTS ASH</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5973.JPG" alt="Hoodie Blue">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX SHORTS FLEECE HOODIE BLUE</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5974.JPG" alt="Hoodie Brown">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX SHORTS FLEECE HOODIE BROWN</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5966.JPG" alt="Mesh Longsleeve">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX MESH LONGSLEEVE</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+
+                    <div class="pro">
+                        <img loading="lazy" src="images/vixx-pics/IMG_5964.JPG" alt="Female Skirt">
+                        <div class="des">
+                            <span>VIXX WEARS</span>
+                            <h5>VIIX FEMALE SKIRT</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h4>$50.00</h4>
+                        </div>
+                        <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section-p1">
+        <h3>Subscribe to Our Newsletter</h3>
+        <p>Get exclusive offers and latest product updates delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <h3>VIIX WEARS</h3>
+            <p>Your go-to destination for stylish and trendy apparel. Discover the latest in fashion with our new collections.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-phone"></i> 0912-606-1218</p>
+            <p><i class="fas fa-envelope"></i> info@viixwears.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VIIX WEARS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        (function() {
+            const navToggle = document.getElementById('nav-toggle');
+            const navbar = document.getElementById('navbar');
+            
+            navToggle?.addEventListener('click', function() {
+                navbar.classList.toggle('show');
+                navToggle.classList.toggle('active');
+            });
+
+            navbar?.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navbar.classList.remove('show');
+                    navToggle.classList.remove('active');
+                });
+            });
+        })();
+
+        // Price range filter
+        document.getElementById('priceRange').addEventListener('input', function() {
+            document.getElementById('priceValue').textContent = this.value;
+        });
+
+        function resetFilters() {
+            document.querySelectorAll('.category-filter, .size-filter').forEach(el => el.checked = false);
+            document.getElementById('priceRange').value = 150;
+            document.getElementById('priceValue').textContent = 150;
+        }
+
+        // Newsletter form
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsEmail').value;
+            if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alert('Thank you for subscribing!');
+                this.reset();
+            } else {
+                alert('Please enter a valid email address');
+            }
+        });
+
+        // Cart functionality
+        document.querySelectorAll('.pro a').forEach(btn => {
+            btn.addEventListener('click', function(e){
+                e.preventDefault();
+                const productName = this.parentElement.querySelector('.des h5').textContent.trim();
+                alert(`Added "${productName}" to cart!`);
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

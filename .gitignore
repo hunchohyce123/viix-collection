@@ -1,0 +1,9 @@
+# Ignore Mac and Windows system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor folders
+.vscode/
+
+# Ignore node_modules if any future tools are added
+node_modules/

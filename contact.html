@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - VIIX WEARS</title>
+    <meta name="description" content="Get in touch with VIIX WEARS. We'd love to hear from you! Contact us via email, phone, or our contact form.">
+    <meta name="theme-color" content="#041e42">
+    <link rel="icon" href="images/logo.JPG" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <a href="index.html" class="brand" aria-label="VIIX WEARS home">
+            <img src="images/logo.JPG" alt="viix logo" class="logo-img">
+        </a>
+
+        <nav aria-label="Primary navigation">
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">SHOP</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a class="active" aria-current="page" href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-cta">
+            <a href="tel:+2349126061218" class="phone-link" aria-label="Call viix-theme">0912-606-1218</a>
+            <a href="contact.html" class="btn small">Book Now</a>
+        </div>
+
+        <div class="toggle-wrapper">
+            <button id="btn" class="toggle-btn" aria-pressed="false" title="Toggle dark mode">
+                <i id="btnicon" class="fa-solid fa-moon" aria-hidden="true"></i>
+                <span id="btntext">Dark Mode</span>
+            </button>
+        </div>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <!-- Contact Banner -->
+    <section class="contact-banner">
+        <div class="banner-content">
+            <h1>Get in Touch</h1>
+            <p>We're here to help and would love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section section-p1">
+        <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info fade-in-up">
+                <h2>Contact Information</h2>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+2349126061218">+234 912 606 1218</a></p>
+                        <p class="small">Available Mon-Fri, 9am-6pm</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@viixwears.com">info@viixwears.com</a></p>
+                        <p class="small">We'll respond within 24 hours</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Location</h3>
+                        <p>Lagos, Nigeria</p>
+                        <p class="small">Visit our showroom for a personal experience</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Business Hours</h3>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        <p>Sat: 10:00 AM - 4:00 PM</p>
+                        <p>Sun: Closed</p>
+                    </div>
+                </div>
+
+                <div class="social-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form fade-in-up">
+                <h2>Send us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="form-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="form-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject <span class="required">*</span></label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="order">Order Related</option>
+                            <option value="returns">Returns & Exchanges</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="form-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="form-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn">Send Message</button>
+                    <span class="form-success" style="display:none">Thank you! We'll get back to you soon.</span>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-p1">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>What are your shipping rates?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>We offer free shipping on orders above ₦10,000. For orders below that, shipping costs start from ₦500 depending on your location.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>How long does delivery take?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Most orders are delivered within 3-7 business days depending on your location. Express delivery is available for selected areas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>Do you have a return policy?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! We offer 14-day returns on unused items in original packaging. Contact us for details on how to initiate a return.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>Can I exchange items for different sizes?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! We offer free exchanges within 14 days of purchase. Contact our support team to arrange an exchange.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>How can I track my order?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Once your order ships, you'll receive a tracking number via email. Use this to monitor your package's status in real-time.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <button class="faq-question">
+                    <span>Do you offer bulk orders or wholesale?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! We have special pricing for bulk and wholesale orders. Email us at wholesale@viixwears.com for more information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section-p1">
+        <h3>Subscribe to Our Newsletter</h3>
+        <p>Get the latest updates on new products and exclusive offers delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <h3>VIIX WEARS</h3>
+            <p>Your go-to destination for stylish and trendy apparel. Discover the latest in fashion with our new collections.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-phone"></i> 0912-606-1218</p>
+            <p><i class="fas fa-envelope"></i> info@viixwears.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VIIX WEARS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        (function() {
+            const navToggle = document.getElementById('nav-toggle');
+            const navbar = document.getElementById('navbar');
+            
+            navToggle?.addEventListener('click', function() {
+                navbar.classList.toggle('show');
+                navToggle.classList.toggle('active');
+            });
+
+            navbar?.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navbar.classList.remove('show');
+                    navToggle.classList.remove('active');
+                });
+            });
+        })();
+
+        // Contact form validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            let isValid = true;
+
+            if (!name) {
+                document.getElementById('name').classList.add('error');
+                isValid = false;
+            } else {
+                document.getElementById('name').classList.remove('error');
+            }
+
+            if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                document.getElementById('email').classList.add('error');
+                isValid = false;
+            } else {
+                document.getElementById('email').classList.remove('error');
+            }
+
+            if (!message) {
+                document.getElementById('message').classList.add('error');
+                isValid = false;
+            } else {
+                document.getElementById('message').classList.remove('error');
+            }
+
+            if (isValid) {
+                document.querySelector('.form-success').style.display = 'block';
+                this.reset();
+                setTimeout(() => {
+                    document.querySelector('.form-success').style.display = 'none';
+                }, 3000);
+            }
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', function() {
+                const faqItem = this.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Newsletter form
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsEmail').value;
+            if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alert('Thank you for subscribing!');
+                this.reset();
+            } else {
+                alert('Please enter a valid email address');
+            }
+        });
+
+        // Scroll animations
+        (function() {
+            const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -100px 0px' };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in-up');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in-up, .faq-item').forEach(el => {
+                observer.observe(el);
+            });
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
